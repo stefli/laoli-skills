@@ -17,6 +17,13 @@
 | [`laoli-tvp-dh`](https://github.com/stefli/laoli-tvp-dh) | tvp-dh | 科技竖屏叠本人脸数字人圆窗口播 | `tvp-dh` |
 | [`laoli-opendesign-codex`](https://github.com/stefli/laoli-opendesign-codex) | OpenDesign Codex免费动效 | Open Design 动效走本机 Codex→Magpie→WorkBuddy | `opendesign-codex` |
 | [`laoli-she`](https://github.com/stefli/laoli-she) | she | 写实东亚女性半身短视频生成与迭代 | `she` |
+| [`laoli-lht`](https://github.com/stefli/laoli-lht) | LHT 老李上手台实操视频 | 老李上手台 9:16 真录屏圈粉（结果先行、三步跟做）；**非 TVP 科技播报**。可复用渲染模板待样片验收 | `skill-1795272765506` |
+
+## Current video lines
+
+- **TVP**（[`laoli-tvp`](https://github.com/stefli/laoli-tvp)）：科技播报。`TVP` 前缀只用于这条线，不要用到上手台新工程。
+- **LHT**（[`laoli-lht`](https://github.com/stefli/laoli-lht)，Lao Li Hands-on Tutorials）：对外昵称「LHT 老李上手台」。主版 **9:16**（1080×1920 或 1440×2560）。旧 16:9 教程资产可保留，但新片不要把横屏整幅缩小或简单裁切后充主画面。可复用渲染模板仍待样片验收，索引列仓不等于视频源模板已完成。
+- 本索引不删除、不改写历史 TVP 技能仓。
 
 ## Sync recipe
 
