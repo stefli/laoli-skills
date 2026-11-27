@@ -20,6 +20,7 @@
 | [`laoli-she`](https://github.com/stefli/laoli-she) | she | 写实东亚女性半身短视频生成与迭代 | `she` |
 | [`laoli-completion-growth`](https://github.com/stefli/laoli-completion-growth) | 视频完播涨粉 | 科技短视频完播/涨粉改版清单（内容节奏优先，不替代成片技能） | `skill-1794264129582` |
 | [`laoli-lht`](https://github.com/stefli/laoli-lht) | LHT 老李上手台实操视频 | 老李上手台 9:16 真录屏圈粉（结果先行、三步跟做）；**非 TVP 科技播报**。可复用渲染模板待样片验收 | `skill-1795272765506` |
+| [`laoli-news-catcher`](https://github.com/stefli/laoli-news-catcher) | 本地新闻捕手 | 本机可单独跑的科技新闻抓取：公开 RSS/Atom 收集，按小时报/晨汇总口径可选写报；不依赖 Grok Bot | 本地程序 |
 
 ## Current video lines
 
